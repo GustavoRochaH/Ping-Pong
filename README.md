@@ -1,58 +1,41 @@
-#  Jogo de ping pong
+# Ping Pong
 
-##  Objetivo do Jogo
-Marcar o maximo de pontos no adversario e defender/rebater a bola de entrar na sua area
+Jogo de ping pong para navegador, com modo contra o computador e modo para dois jogadores. Feito com HTML, CSS e JavaScript puro, sem bibliotecas.
 
-##  Mecânica Principal
-- Usar a cetas ou o mouse para movimentar a barra de proteção
-- Cada acerto vale 1 ponto.
-- Quem marcar mais acertos ganha
+![Partida contra o computador](docs/jogo.png)
 
-##  Público-Alvo
-Voltado para pessoas de todas as idades que gostam de jogos casuais, rápidos e desafiadores.
+## Funcionalidades
 
-##  Motivação para Criá-lo
-Projeto de tecnico desenvolvendo html css e javascript
+- **Um jogador:** contra a CPU, em três dificuldades (fácil, médio e difícil)
+- **Dois jogadores:** no mesmo teclado
+- Bola que acelera a cada rebatida no modo de um jogador
+- Power-ups que aumentam a barra por 5 segundos
+- Placar em tempo real
 
-##  Cenário
-O jogo se passa num fundo preto com foco na bola branca que n pode ultrapassar a area de nenhum jogado
+## Controles
 
----
+| Modo | Jogador | Controle |
+|---|---|---|
+| Um jogador | Você | Mouse |
+| Dois jogadores | Jogador 1 | `W` e `S` |
+| Dois jogadores | Jogador 2 | `↑` e `↓` |
 
-##  Tecnologias Utilizadas
-- HTML
-- CSS
-- JavaScript
+## Como executar
 
----
+Não precisa instalar nada.
 
-##  Como Jogar
-- Usar as cetinhas, WASD ou o mouse para movimentar as barras.
-- Cada acerto vale 1 ponto.
-- Se marcar 3 pontos vence
+```bash
+git clone https://github.com/GustavoRochaH/Ping-Pong.git
+```
 
----
+Depois, abra `jogo/Tela-Inicio.html` no navegador.
 
-##Melhorias futuras
+## Próximos passos
 
--Adicionar sons de impacto e de vitória e derrota
+- [ ] Fim de partida ao atingir uma pontuação
+- [ ] Sons de impacto, vitória e derrota
+- [ ] Controles por toque no celular
 
-##Funcionalidades
+## Autores
 
--Placar de pontos
--Niveis de dificuldade
--powerups
-
-##Como Executar
-
--git clone <link>
-
-##Autores
--Gustvao Rocha H
-user-GustavoRochaH
-
--Miguel Sangali
-user-Migss2
-
-
-
+Projeto do curso técnico, feito por [Gustavo Rocha](https://github.com/GustavoRochaH) e [Miguel Sangali](https://github.com/Migss2).
